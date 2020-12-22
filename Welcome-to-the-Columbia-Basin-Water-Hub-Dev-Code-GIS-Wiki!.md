@@ -1,4 +1,4 @@
-# Welcome to the Columbia Basin Water Hub Wiki
+# What is this Wiki all about?
 
 Here is where you can find all of the information that you need in order to use the Columbia Basin with various languages in order to carry out any data access, analysis, or app development. 
 
